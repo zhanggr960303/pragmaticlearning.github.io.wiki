@@ -1,4 +1,6 @@
-Welcome to the pragmaticlearning.github.io wiki!
+# Welcome to the pragmaticlearning.github.io wiki!
+
+## Introduction 
 
 This repo was created:
 * To showcase single repository workflows
